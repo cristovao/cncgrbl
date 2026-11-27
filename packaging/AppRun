@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+HERE="$(dirname "$(readlink -f "$0")")"
+export LD_LIBRARY_PATH="$HERE/usr/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+if [ -d "$HERE/usr/share/X11/xkb" ]; then
+    export XKB_CONFIG_ROOT="$HERE/usr/share/X11/xkb"
+fi
+exec "$HERE/usr/bin/cncgrbl" "$@"

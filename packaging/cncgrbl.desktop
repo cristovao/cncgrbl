@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=CNC GRBL
+GenericName=Gravação laser GRBL
+Comment=Posiciona um SVG e grava a laser numa CNC GRBL
+Exec=cncgrbl
+Icon=cncgrbl
+Categories=Graphics;Engineering;
+Terminal=false
+StartupWMClass=cncgrbl

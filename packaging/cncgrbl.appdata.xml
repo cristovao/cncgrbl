@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.cristovao.cncgrbl</id>
+  <metadata_license>LGPL-2.1+</metadata_license>
+  <name>CNC GRBL</name>
+  <summary>Posiciona um SVG e grava a laser numa CNC GRBL</summary>
+  <url type="homepage">https://github.com/cristovao/cncgrbl</url>
+  <description>
+    <p>Editor de mesa para colocar um desenho SVG numa área em milímetros e enviá-lo a uma CNC com firmware GRBL.</p>
+  </description>
+  <launchable type="desktop-id">cncgrbl.desktop</launchable>
+  <provides>
+    <binary>cncgrbl</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <developer id="io.github.cristovao">
+    <name>cristovao</name>
+  </developer>
+</component>

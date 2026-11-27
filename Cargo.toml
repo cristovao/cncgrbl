@@ -1,0 +1,14 @@
+[package]
+name = "cncgrbl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gpui = "0.2.2"
+# default-features desliga libudev (nem sempre instalado); listagem ainda funciona via /sys.
+serialport = { version = "4", default-features = false }
+roxmltree = "0.20"
+
+# gpui → async-tar → xattr 0.2.3 still references libc::ENOATTR,
+# removed in libc 0.2.190+. Pin until upstream updates.
+libc = "=0.2.189"
